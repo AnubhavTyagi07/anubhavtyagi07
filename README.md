@@ -56,17 +56,6 @@ EDIT: Write 2 to 3 honest sentences. What problem it solves, what approach you a
 | **◈ Tools**           | Git · GitHub · VS Code                                       |
 | **◈ Learning**        | EDIT: DSA · Embedded Systems · App Development               |
  
-## ⚡ TROPHY_CACHE — high scores ⚡
- 
-| Achievement                | Detail                                   | When |
-| -------------------------- | ---------------------------------------- | ---- |
-| 🦈 **GitHub Pull Shark**   | Earned for merged pull requests          | 2026 |
-| 🎯 **GitHub YOLO**         | Earned achievement badge                 | 2026 |
-| ⚡ **GitHub Quickdraw**    | Earned achievement badge                 | 2026 |
-| EDIT: 🏆 **Real hackathon / contest** | EDIT: rank, project, team size  | EDIT |
- 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=AnubhavTyagi07&theme=radical&no-frame=true&no-bg=true&margin-w=12&row=1&column=6)](https://github.com/AnubhavTyagi07?tab=achievements)
- 
 ## ▓▒░ THE_GRID — live telemetry ░▒▓
  
 ![Snake animation](https://raw.githubusercontent.com/AnubhavTyagi07/AnubhavTyagi07/output/github-contribution-grid-snake.svg)
